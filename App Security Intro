@@ -1,0 +1,23 @@
+OIS Model:  Physical, Data Link, Network, Transport, Secession, Presetation, Application 
+
+
+Applicaion Security: Adding, developing, and testing security features. To prevent accessa nd modification of ur applications data. Make secure software. Security should be checking in every SDLC step.
+
+
+Types of Security Testing: Penetrtion Testing, Vulnearbiliy Assesment
+
+
+Methadology of Security testing: White Box Testing, BalckBox Testing, Grey Box Testing.
+
+
+Techniques Of Appplication Testing: Static Application Security Testing (Read code to see is code written right, flow is correct, is there any possibility of data leakage in code) 
+DAST (Dynamic Application Security Testing): Check security of application by actully executing it and interating it as attacker would. We can do it by SQL Injection, XSS.
+
+---------------------------------------____________________________--------------------------------------
+__________________________________------------------------------------___________________________________
+
+
+
+OWASP (Open Web App Security Project): Lets discuss Attacks in To 10 Vulnearbilities:
+A01:2021___ Broken Access Control: Low privilage user try to access data of high previliage user in application. 
+A02:2021___ Cryptographic Failures: 
